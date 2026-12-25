@@ -3,7 +3,8 @@ local ROOT = "https://raw.githubusercontent.com/lllA1exlll2/Optix-hub/main/"
 local games = {
     -- Укажите GameId и/или список PlaceId. Если заданы оба, должны совпасть оба.
     { gameId = 10771680162, places = { 91652462379782 }, file = "Games/CanYouPassADrivingTest.lua" },
-    { gameId = 10112019404, places = { 138485390344924, 105401128498345, 90184287580174 }, file = "Games/Killstreak.lua" },
+    -- Проверка только по gameId: обфускатор портит большие PlaceId (scientific notation).
+    { gameId = 10112019404, places = {}, file = "Games/Killstreak.lua" },
     { gameId = 10773416193, places = { 78884249003161 }, file = "Games/VoxelWars.lua" },
     { gameId = 0, places = {}, file = "Games/ExampleGame.lua" },
 }
