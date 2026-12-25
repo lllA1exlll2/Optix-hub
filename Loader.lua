@@ -1,1 +1,79 @@
-return(function(...)local m={"\115\100\043\114\097\100\083\061","\119\121\043\107\078\073\068\076\103\087\116\105\078\118\067\073\065\073\070\108\053\087\067\110\065\112\061\061","\112\121\067\076\057\121\083\061","\119\121\043\107\078\073\068\076\112\121\043\090\118\118\116\110\083\100\043\108\057\048\043\069\057\087\082\121\113\118\077\066\103\100\103\108\115\098\077\101\115\118\069\061";"\103\100\082\048\097\100\083\061","\048\052\049\119\117\107\098\071\120\072\098\105\048\053\104\119\117\072\098\071\120\072\098\056\048\053\055\112\090\107\098\071\120\072\098\116\048\053\083\117\048\053\056\112\076\107\098\048\048\053\089\112\107\115\100\050\048\053\097\112\090\072\098\054\048\053\079\112\107\115\100\098\048\065\085\119\074\054\069\061","\119\121\043\107\078\073\068\076\081\121\082\101\097\085\072\048\057\087\103\111\113\054\077\101\115\118\069\061";"\089\049\051\048\113\073\111\120\115\118\120\061","\119\121\043\107\078\073\068\076\119\073\111\111\097\073\051\101\078\083\115\111\097\118\083\090\097\085\103\111";"\103\121\082\090\078\100\116\049";"\078\087\082\090\078\050\061\061","\083\121\103\090\078\069\077\076\115\100\082\087\113\118\072\111\115\100\082\076\097\117\061\061";"\103\100\103\105\115\050\061\061","\113\085\119\048\057\085\068\088\053\054\116\054\065\073\057\090\078\121\082\048\113\085\103\114\115\073\072\082\057\087\072\076\097\066\119\082\097\066\112\090\065\121\116\107\053\121\067\101\097\069\069\067\078\073\111\101\097\100\071\054\053\048\116\071\115\100\082\105\053\118\111\110\065\114\116\107\065\118\082\090\053\071\061\061","\119\085\103\054\065\073\119\106\097\121\105\061","\097\100\116\111\078\100\082\090\078\071\061\061","\115\118\077\101\097\121\043\122\078\118\112\061";"\083\100\067\111\065\121\103\070\078\050\061\061","\119\121\043\107\078\083\082\122","\078\087\082\101\078\112\061\061","\115\121\043\106\115\050\061\061","\057\100\067\111\065\121\103\108";"\081\085\103\114\103\087\103\054\113\118\078\106\078\118\112\061";"\083\049\119\111\057\066\119\082\057\122\115\110\113\112\061\061";"\089\049\051\048\113\073\111\120\115\118\120\088\120\050\061\061","\103\100\111\082\097\118\083\090\097\085\103\111";"\078\121\043\107\078\083\082\122","\083\087\103\108\115\100\116\054\078\083\107\082\084\112\061\061";"\048\070\049\112\107\081\079\119\117\116\098\048\048\053\079\112\090\116\098\109\048\065\085\119\074\098\079\112\076\107\100\098\048\053\102\119\117\072\100\053\048\065\053\119\074\098\079\112\076\072\098\110\048\053\049\119\074\114\105\117\048\070\056\119\117\072\098\109\048\053\053\112\107\115\100\050\048\065\108\119\117\107\098\110\120\072\098\056\048\053\055\112\107\072\098\088\048\053\076\119\074\107\100\085\048\053\073\112\076\115\098\105\048\053\083\117\048\053\117\117";"\057\049\051\111\115\121\105\061";"\089\100\116\111\078\100\103\122"}local function n(V)return m[V+24521]end do local V=type local B=string.sub local I=m local S=string.len local e=table.concat local k=math.floor local U=string.char local h=table.insert local N={Z=46,c=31,k=45,o=33,j=41;s=29,i=56;S=20;e=44;V=40;E=4,["\052"]=10;L=47;w=17,a=27,u=32,P=42,D=12;Y=19,U=7,q=26,B=39;t=61;["\055"]=59,["\057"]=28;Q=18,["\047"]=14,["\051"]=1,N=25,y=54;["\056"]=63,X=58;h=15;n=53;["\054"]=50;F=9,f=43,G=48;["\049"]=55,T=30;b=2,R=37;["\053"]=11,z=36;["\050"]=0,A=24;d=6;x=8;m=62,["\048"]=52;r=34,l=51;J=35,C=49;H=13;g=21,p=16,O=3,I=23,M=57,W=38;K=60,["\043"]=5,v=22}for J=1,#I,1 do local Y=I[J]if V(Y)=="\115\116\114\105\110\103"then local V=S(Y)local m={}local n=1 local r=0 local F=0 while n<=V do local I=B(Y,n,n)local S=N[I]if S then r=r+S*64^(3-F)F=F+1 if F==4 then F=0 local V=k(r/65536)local B=k((r%65536)/256)local I=r%256 h(m,U(V,B,I))r=0 end elseif I=="\061"then h(m,U(k(r/65536)))if n>=V or B(Y,n+1,n+1)~="\061"then h(m,U(k((r%65536)/256)))end break end n=n+1 end I[J]=e(m)end end end local V=n(-24507)local B={{[n(-24494)]=10771680162,[n(-24499)]={91652462379782},[n(-24501)]=n(-24517)},{[n(-24494)]=10112019404;[n(-24499)]={1.3848539034492e+14,1.0540112849835e+14;90184287580174},[n(-24501)]=n(-24514)},{[n(-24494)]=10773416193;[n(-24499)]={78884249003161},[n(-24501)]=n(-24519)};{[n(-24494)]=0,[n(-24499)]={};[n(-24501)]=n(-24512)}}local function I(V)for B=1,4,1 do if pcall(function()(game:GetService(n(-24497))):SetCore(n(-24509),{[n(-24516)]=n(-24513);[n(-24508)]=V,[n(-24506)]=5})end)then return end task[n(-24500)](.5)end warn(n(-24496)..V)end local S,e=pcall(function()return getgenv()end)if not S or type(e)~=n(-24520)then e=_G end local k=e[n(-24513)]if k then if k[n(-24505)]then return end if k[n(-24511)]and not k[n(-24511)][n(-24504)]then k[n(-24511)]:Show()return end if k[n(-24518)]then k[n(-24518)]()end end e[n(-24498)]=false e[n(-24513)]={[n(-24505)]=true}if not game:IsLoaded()then game[n(-24490)]:Wait()end local U for V,B in ipairs(B)do local I=B[n(-24494)]>0 local S=#B[n(-24499)]>0 if(I or S)and((not I or game[n(-24502)]==B[n(-24494)])and(not S or game[n(-24503)]>0 and table[n(-24510)](B[n(-24499)],game[n(-24503)])))then U=B[n(-24501)]break end end if not U then e[n(-24513)]=nil I(n(-24515))return end local function h(B)local I=V..B return(loadstring(game:HttpGet(I)))()end local N=n(-24495)local J,Y=pcall(function()local V=h(N)V[n(-24505)]=true e[n(-24513)]=V task[n(-24491)](V[n(-24493)])N=U local B=h(U)B(V)V[n(-24505)]=false end)if not J then if e[n(-24513)][n(-24518)]then pcall(e[n(-24513)][n(-24518)])end e[n(-24513)]=nil e[n(-24498)]=false warn(n(-24496)..tostring(Y))I(n(-24492)..N)end end)(...)
+-- OptixHub · main
+local ROOT = "https://raw.githubusercontent.com/lllA1exlll2/Optix-hub/main/"
+local games = {
+    -- Укажите GameId и/или список PlaceId. Если заданы оба, должны совпасть оба.
+    { gameId = 10771680162, places = { 91652462379782 }, file = "Games/CanYouPassADrivingTest.lua" },
+    { gameId = 10112019404, places = { 138485390344924, 105401128498345, 90184287580174 }, file = "Games/Killstreak.lua" },
+    { gameId = 10773416193, places = { 78884249003161 }, file = "Games/VoxelWars.lua" },
+    { gameId = 0, places = {}, file = "Games/ExampleGame.lua" },
+}
+
+local function notify(message)
+    for _ = 1, 4 do
+        if pcall(function()
+            game:GetService("StarterGui"):SetCore("SendNotification", {
+                Title = "OptixHub", Text = message, Duration = 5,
+            })
+        end) then return end
+        task.wait(0.5)
+    end
+    warn("OptixHub: " .. message)
+end
+
+local ok, env = pcall(function() return getgenv() end)
+if not ok or type(env) ~= "table" then env = _G end
+local previous = env.OptixHub
+if previous then
+    if previous.loading then return end
+    if previous.Window and not previous.Window.unloaded then
+        previous.Window:Show()
+        return
+    end
+    if previous.Close then previous.Close() end
+end
+
+env.HubVerified = false
+env.OptixHub = { loading = true }
+if not game:IsLoaded() then game.Loaded:Wait() end
+
+local path
+for _, route in ipairs(games) do
+    local byGame = route.gameId > 0
+    local byPlace = #route.places > 0
+    if (byGame or byPlace)
+        and (not byGame or game.GameId == route.gameId)
+        and (not byPlace or (game.PlaceId > 0 and table.find(route.places, game.PlaceId))) then
+        path = route.file
+        break
+    end
+end
+if not path then
+    env.OptixHub = nil
+    notify("Эта игра пока не поддерживается!")
+    return
+end
+
+local function loadModule(file)
+    local url = ROOT .. file
+    return loadstring(game:HttpGet(url))()
+end
+
+local stage = "Theme.lua"
+local loaded, failure = pcall(function()
+    local Theme = loadModule(stage)
+    Theme.loading = true
+    env.OptixHub = Theme
+    -- Проверка идёт параллельно с загрузкой меню. До ответа доступен только Free.
+    task.spawn(Theme.RestoreKey)
+    stage = path
+    local start = loadModule(path)
+    start(Theme)
+    Theme.loading = false
+end)
+if not loaded then
+    if env.OptixHub.Close then pcall(env.OptixHub.Close) end
+    env.OptixHub = nil
+    env.HubVerified = false
+    warn("OptixHub: " .. tostring(failure))
+    notify("Не удалось открыть меню. Проверьте подключение и " .. stage)
+end
