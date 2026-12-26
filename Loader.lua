@@ -6,6 +6,7 @@ local games = {
     -- Проверка только по gameId: обфускатор портит большие PlaceId (scientific notation).
     { gameId = 10112019404, places = {}, file = "Games/Killstreak.lua" },
     { gameId = 10773416193, places = { 78884249003161 }, file = "Games/VoxelWars.lua" },
+    { gameId = 10774649708, places = {}, file = "Games/ChopTreeGrowEgg.lua" },
     { gameId = 0, places = {}, file = "Games/ExampleGame.lua" },
 }
 
